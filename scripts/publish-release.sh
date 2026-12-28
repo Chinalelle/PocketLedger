@@ -30,10 +30,21 @@ out="releases/$tag"; mkdir -p "$out"
 asset="PocketLedger-$tag.apk"
 cp "$apk" "$out/$asset"
 (cd "$out"; shasum -a 256 "$asset" > "$asset.sha256")
+python3 - "$out" "$asset" "$repo" "$tag" <<'PYMANIFEST'
+import hashlib, json, pathlib, sys
+out, name, repo, tag = sys.argv[1:]
+path = pathlib.Path(out)/name
+digest = hashlib.sha256(path.read_bytes()).hexdigest()
+data = {"tag_name": tag, "draft": False, "prerelease": False, "assets": [
+    {"name":name, "state":"uploaded", "size":path.stat().st_size, "digest":"sha256:"+digest,
+    "browser_download_url":f"https://github.com/{repo}/releases/download/{tag}/{name}"}
+]}
+(path.parent/"update.json").write_text(json.dumps(data,ensure_ascii=False,separators=(",",":"))+"\n")
+PYMANIFEST
 notes="${1:-}"
 if [[ -n "$notes" ]]; then
-  gh release create "$tag" "$out/$asset" "$out/$asset.sha256" --repo "$repo" --target "$commit" --title "小钱罐 $tag" --latest --notes "$notes"
+  gh release create "$tag" "$out/$asset" "$out/$asset.sha256" "$out/update.json" --repo "$repo" --target "$commit" --title "小钱罐 $tag" --latest --notes "$notes"
 else
-  gh release create "$tag" "$out/$asset" "$out/$asset.sha256" --repo "$repo" --target "$commit" --title "小钱罐 $tag" --latest --generate-notes
+  gh release create "$tag" "$out/$asset" "$out/$asset.sha256" "$out/update.json" --repo "$repo" --target "$commit" --title "小钱罐 $tag" --latest --generate-notes
 fi
 gh release view "$tag" --repo "$repo" --json url,tagName,isDraft,isPrerelease,assets

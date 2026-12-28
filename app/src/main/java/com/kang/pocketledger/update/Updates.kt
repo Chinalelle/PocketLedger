@@ -60,20 +60,12 @@ internal object Updates {
         status = UpdateStatus.Checking
         try {
             val release = withContext(Dispatchers.IO) {
-                connect(ReleaseMetadata.API, true) { c ->
-                    val bytes = c.inputStream.use { input ->
-                        val out = java.io.ByteArrayOutputStream()
-                        val buffer = ByteArray(8192)
-                        while (true) {
-                            currentCoroutineContext().ensureActive()
-                            val n = input.read(buffer); if (n < 0) break
-                            require(out.size() + n <= MAX_JSON) { "版本信息过大" }
-                            out.write(buffer,0,n)
-                        }
-                        out.toString(Charsets.UTF_8.name())
-                    }
-                    ReleaseMetadata.parse(bytes,version(context))
-                }
+                // The small static release manifest avoids the anonymous REST API rate limit.
+                // REST remains a fallback for a release without the manifest.
+                try {
+                    fetchRelease(context, ReleaseMetadata.MANIFEST, false)
+                } catch (e: CancellationException) { throw e }
+                catch (e: Exception) { fetchRelease(context, ReleaseMetadata.API, true) }
             }
             status = if (release == null) UpdateStatus.Current else UpdateStatus.Available(release)
             if (release != null || manual) showDialog = true
@@ -85,6 +77,22 @@ internal object Updates {
             if (manual) showDialog = true
         }
     }
+
+    private suspend fun fetchRelease(context: Context, url: String, api: Boolean): ReleaseAsset? =
+        connect(url, api) { c ->
+            val json = c.inputStream.use { input ->
+                val out = java.io.ByteArrayOutputStream()
+                val buffer = ByteArray(8192)
+                while (true) {
+                    currentCoroutineContext().ensureActive()
+                    val n = input.read(buffer); if (n < 0) break
+                    require(out.size() + n <= MAX_JSON) { "版本信息过大" }
+                    out.write(buffer, 0, n)
+                }
+                out.toString(Charsets.UTF_8.name())
+            }
+            ReleaseMetadata.parse(json, version(context))
+        }
 
     suspend fun download(context: Context, release: ReleaseAsset) {
         if (status is UpdateStatus.Downloading) return

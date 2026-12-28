@@ -11,7 +11,7 @@
 [最新稳定版 APK（GitHub Releases）](https://github.com/Chinalelle/PocketLedger/releases/latest) · [MIT 许可证](LICENSE)
 
 1. 首次安装或从 1.3.0 升级请从上面的 Releases 下载官方 APK，直接覆盖安装。不要先卸载旧版。
-2. 1.3.1 起应用启动时每天最多一次查询官方 GitHub Releases；可在「设置 → 记账工具 → 版本更新」手动检查或关闭自动检查。
+2. 1.3.2 起应用启动时每天最多一次检查官方 GitHub Releases 的静态 update.json（REST API 备用，避免匿名 API 限流）；可在「设置 → 记账工具 → 版本更新」手动检查或关闭自动检查。
 3. 有新版本时选择下载。下载后校验 GitHub SHA-256、包名、版本号和当前安装证书，只有验证通过才提供系统安装入口。需用户在 Android 系统允许来自本应用的安装并确认安装；不支持静默安装。
 4. 检查仅请求公开版本信息，不上传账本、标签、通知原文、账户信息或设备标识。GitHub 访问受阻时不影响记账，可手动重试。
 5. 新版本维护者在拥有原签名的本机运行 `scripts/publish-release.sh`，自动测试、构建、核对签名并创建 Release，无需手动传 APK。私钥不上传 GitHub。

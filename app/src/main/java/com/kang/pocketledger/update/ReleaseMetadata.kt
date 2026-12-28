@@ -8,6 +8,7 @@ internal object ReleaseMetadata {
     const val REPO = "Chinalelle/PocketLedger"
     const val API = "https://api.github.com/repos/$REPO/releases/latest"
     const val PAGE = "https://github.com/$REPO/releases/latest"
+    const val MANIFEST = "$PAGE/download/update.json"
     const val MAX_APK_BYTES = 50L * 1024 * 1024
 
     private fun parts(version: String): List<Int>? {
