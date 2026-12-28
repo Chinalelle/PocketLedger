@@ -24,7 +24,7 @@ export ANDROID_SDK_ROOT="$ANDROID_HOME"
 signer="$(find "$ANDROID_HOME/build-tools" -name apksigner -type f | sort | tail -1)"
 [[ -x "$signer" ]]
 apk=app/build/outputs/apk/release/app-release.apk
-actual="$("$signer" verify --print-certs "$apk" | sed -n 's/Signer #1 certificate SHA-256 digest: //p')"
+actual="$("$signer" verify --print-certs "$apk" | sed -nE 's/^.*[Ss]igner.*certificate SHA-256 digest: ([0-9a-f]+)$/\1/p' | sort -u)"
 [[ "$actual" == "$expected_cert" ]] || { echo "Signing certificate is not the official one. Refusing release." >&2; exit 1; }
 out="releases/$tag"; mkdir -p "$out"
 asset="PocketLedger-$tag.apk"
