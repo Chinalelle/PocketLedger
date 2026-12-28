@@ -8,7 +8,7 @@
 
 ## 下载与自动更新
 
-[最新稳定版 APK（GitHub Releases）](https://github.com/Chinalelle/PocketLedger/releases/latest) · [MIT 许可证](LICENSE)
+[最新稳定版 APK（GitHub Releases）](https://github.com/Chinalelle/PocketLedger/releases/latest) · [MIT 许可证](LICENSE) · [更新与发布流程](docs/UPDATING.md)
 
 1. 首次安装或从 1.3.0 升级请从上面的 Releases 下载官方 APK，直接覆盖安装。不要先卸载旧版。
 2. 1.3.2 起应用启动时每天最多一次检查官方 GitHub Releases 的静态 update.json（REST API 备用，避免匿名 API 限流）；可在「设置 → 记账工具 → 版本更新」手动检查或关闭自动检查。
