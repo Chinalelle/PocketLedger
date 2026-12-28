@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 系统栏交给 enableEdgeToEdge 处理，这里只保证无 ActionBar 与正确底色 -->
+    <style name="Theme.PocketLedger" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F5F7F3</item>
+    </style>
+</resources>

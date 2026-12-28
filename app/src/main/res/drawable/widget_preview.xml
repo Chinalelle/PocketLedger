@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 10/11 的桌面不支持 previewLayout，使用对应的静态预览。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="198dp" android:height="92.4dp" android:viewportWidth="300" android:viewportHeight="140">
+    <path android:fillColor="#E3E5E8"
+        android:pathData="M22,0 H132 V140 H22 Q0,140 0,118 V22 Q0,0 22,0 Z" />
+    <path android:fillColor="#CFD3D7"
+        android:pathData="M132,0 H278 Q300,0 300,22 V118 Q300,140 278,140 H132 Z" />
+    <path android:fillColor="#505861"
+        android:pathData="M11,20 a8,8 0,1 0,16 0 a8,8 0,1 0,-16 0 M80,104 h34 q10,0 10,10 v8 q0,10 -10,10 h-36 q-10,0 -10,-10 v-8 q0,-10 10,-10 Z" />
+    <path android:fillColor="#F8F9FA"
+        android:pathData="M32,16 H76 V23 H32 Z M18,72 h36 q10,0 10,10 v8 q0,10 -10,10 h-36 q-10,0 -10,-10 v-8 q0,-10 10,-10 Z M78,72 h36 q10,0 10,10 v8 q0,10 -10,10 h-36 q-10,0 -10,-10 v-8 q0,-10 10,-10 Z M18,104 h36 q10,0 10,10 v8 q0,10 -10,10 h-36 q-10,0 -10,-10 v-8 q0,-10 10,-10 Z" />
+    <path android:strokeColor="#292E34" android:strokeWidth="3" android:strokeLineCap="round"
+        android:pathData="M13,36 L21,47 L29,36 M21,47 V59 M14,47 H28 M14,52 H28 M45,36 Q52,36 52,47 Q52,59 45,59 Q38,59 38,47 Q38,36 45,36 M59,57 V58 M73,36 Q80,36 80,47 Q80,59 73,59 Q66,59 66,47 Q66,36 73,36 M94,36 Q101,36 101,47 Q101,59 94,59 Q87,59 87,47 Q87,36 94,36" />
+    <path android:strokeColor="#505861" android:strokeWidth="4" android:strokeLineCap="round"
+        android:pathData="M26,86 h20 M86,86 h20 M26,118 h20 M89,118 h0.1 M96,118 h0.1 M103,118 h0.1" />
+    <path android:fillColor="#FAFBFC"
+        android:pathData="M150,8 h28 q10,0 10,10 v8 q0,10 -10,10 h-28 q-10,0 -10,-10 v-8 q0,-10 10,-10 Z M202,8 h28 q10,0 10,10 v8 q0,10 -10,10 h-28 q-10,0 -10,-10 v-8 q0,-10 10,-10 Z M254,8 h28 q10,0 10,10 v8 q0,10 -10,10 h-28 q-10,0 -10,-10 v-8 q0,-10 10,-10 Z M150,40 h28 q10,0 10,10 v8 q0,10 -10,10 h-28 q-10,0 -10,-10 v-8 q0,-10 10,-10 Z M202,40 h28 q10,0 10,10 v8 q0,10 -10,10 h-28 q-10,0 -10,-10 v-8 q0,-10 10,-10 Z M254,40 h28 q10,0 10,10 v8 q0,10 -10,10 h-28 q-10,0 -10,-10 v-8 q0,-10 10,-10 Z M150,72 h28 q10,0 10,10 v8 q0,10 -10,10 h-28 q-10,0 -10,-10 v-8 q0,-10 10,-10 Z M202,72 h28 q10,0 10,10 v8 q0,10 -10,10 h-28 q-10,0 -10,-10 v-8 q0,-10 10,-10 Z M254,72 h28 q10,0 10,10 v8 q0,10 -10,10 h-28 q-10,0 -10,-10 v-8 q0,-10 10,-10 Z M150,104 h28 q10,0 10,10 v8 q0,10 -10,10 h-28 q-10,0 -10,-10 v-8 q0,-10 10,-10 Z M202,104 h28 q10,0 10,10 v8 q0,10 -10,10 h-28 q-10,0 -10,-10 v-8 q0,-10 10,-10 Z M254,104 h28 q10,0 10,10 v8 q0,10 -10,10 h-28 q-10,0 -10,-10 v-8 q0,-10 10,-10 Z" />
+    <path android:strokeColor="#292E34" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M161,18 L165,15 V29 M212,18 Q213,14 217,15 Q222,16 219,21 L212,29 H220 M264,17 Q268,13 271,16 Q274,20 268,22 Q274,22 272,27 Q269,31 264,28 M167,60 V47 L160,56 H169 M220,47 H213 L212,53 Q221,49 220,57 Q218,63 212,59 M270,47 Q264,48 264,56 C264,62 273,62 272,56 C271,51 265,52 264,55 M160,79 H168 L162,93 M216,86 C211,86 211,79 216,79 C221,79 221,86 216,86 C210,86 210,93 216,93 C222,93 222,86 216,86 M266,93 Q272,92 272,84 C272,78 263,78 264,84 C265,89 271,88 272,85 M164,123 h0.2 M216,111 C222,111 222,125 216,125 C210,125 210,111 216,111 M259,118 L264,112 H276 V124 H264 Z M267,116 L271,120 M271,116 L267,120" />
+</vector>

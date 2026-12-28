@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="widget_green">#103F37</color>
+    <color name="widget_mint">#C1E4D4</color>
+    <color name="widget_gold">#F8CA71</color>
+    <color name="widget_keypad">#142B26</color>
+    <color name="widget_key">#233E36</color>
+    <color name="widget_ink">#EEFAF3</color>
+    <color name="widget_accent">#ACE0CA</color>
+</resources>

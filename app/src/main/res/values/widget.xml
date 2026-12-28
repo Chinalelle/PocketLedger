@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_title">快捷记账</string>
+    <string name="widget_description">输入金额后点标签直接记账，点更多可在应用内补填。</string>
+    <string name="widget_amount">¥%1$s</string>
+    <string name="widget_empty">¥0.00</string>
+    <string name="widget_more">更多，打开本笔账单填写标签</string>
+    <string name="widget_fill">＋ 补填</string>
+    <string name="widget_save">记为%1$s</string>
+    <string name="widget_done">✓ 已记 %1$s</string>
+    <string name="widget_need_amount">请先输入金额</string>
+    <string name="widget_not_saved">未保存，请重试</string>
+    <string name="widget_delete">退格</string>
+    <string name="widget_decimal">小数点</string>
+    <string name="widget_preview_tag_1">早饭</string>
+    <string name="widget_preview_tag_2">午饭</string>
+    <string name="widget_preview_tag_3">晚饭</string>
+
+    <color name="widget_green">#104F43</color>
+    <color name="widget_mint">#D9F3E5</color>
+    <color name="widget_gold">#FFD278</color>
+    <color name="widget_keypad">#EDF2ED</color>
+    <color name="widget_key">#FFFFFF</color>
+    <color name="widget_ink">#173E35</color>
+    <color name="widget_accent">#246551</color>
+
+    <style name="WidgetButtonBase">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_margin">2dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:background">@drawable/widget_frost_key</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+    <style name="WidgetKey" parent="WidgetButtonBase">
+        <item name="android:textColor">#292E34</item>
+        <item name="android:textSize">19sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:fontFeatureSettings">tnum</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:autoSizeTextType">uniform</item>
+        <item name="android:autoSizeMinTextSize">10dp</item>
+        <item name="android:autoSizeMaxTextSize">20sp</item>
+        <item name="android:autoSizeStepGranularity">1sp</item>
+    </style>
+    <style name="WidgetTag" parent="WidgetKey">
+        <item name="android:textColor">#35404A</item>
+        <item name="android:background">@drawable/widget_frost_tag</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:autoSizeMinTextSize">9dp</item>
+        <item name="android:autoSizeMaxTextSize">14sp</item>
+        <item name="android:paddingHorizontal">3dp</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:layout_weight">1</item>
+    </style>
+    <style name="WidgetRow">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:baselineAligned">false</item>
+    </style>
+</resources>

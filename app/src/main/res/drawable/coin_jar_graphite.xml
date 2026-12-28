@@ -1,0 +1,33 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="136dp" android:height="136dp" android:viewportWidth="136" android:viewportHeight="136">
+    <!-- 桌面、光斑和玻璃背面 -->
+    <path android:fillColor="#302A2C2E" android:pathData="M9,119a59,8 0,1 0,118 0a59,8 0,1 0,-118 0"/>
+    <path android:fillColor="#28F9FBFF" android:pathData="M22,76a49,49 0,1 0,98 0a49,49 0,1 0,-98 0"/>
+    <path android:fillColor="#CED1D5" android:pathData="M52,47L52,56C51,63 33,62 33,79L33,105Q33,121 50,121H89Q106,121 106,105V79C106,63 88,63 88,56L88,47Z"/>
+    <path android:fillColor="#888B8F" android:pathData="M55,51L55,58C55,65 38,65 38,80V104Q38,117 51,117H88Q101,117 101,104V80C101,66 84,65 84,58L84,51Z"/>
+    <path android:fillColor="#E6E9ED" android:pathData="M55,58Q70,63 84,58L84,55H55Z"/>
+    <!-- 叠放的金币 -->
+    <path android:fillColor="#CCD3DC" android:pathData="M42,94H98V108Q98,115 88,115H51Q42,115 42,108Z"/>
+    <path android:fillColor="#F0F6FF" android:pathData="M50,95h41a3,3 0,0 0,0 -6h-41a3,3 0,0 0,0 6M47,104H94a3,3 0,0 0,0 -6H47a3,3 0,0 0,0 6M50,113H90a3,3 0,0 0,0 -6H50a3,3 0,0 0,0 6"/>
+    <path android:fillColor="#E3EAF4" android:pathData="M44,90a15,15 0,1 0,30 0a15,15 0,1 0,-30 0"/>
+    <path android:fillColor="#F4F9FF" android:pathData="M45,88a14,14 0,1 0,28 0a14,14 0,1 0,-28 0"/>
+    <path android:fillColor="#B8BEC7" android:pathData="M65,95a17,17 0,1 0,34 0a17,17 0,1 0,-34 0"/>
+    <path android:fillColor="#F2F7FF" android:pathData="M64,93a17,17 0,1 0,34 0a17,17 0,1 0,-34 0"/>
+    <path android:strokeColor="#D5DCE6" android:strokeWidth="1.8" android:pathData="M68,93a13,13 0,1 0,26 0a13,13 0,1 0,-26 0"/>
+    <path android:strokeColor="#A1A7AF" android:strokeLineCap="round" android:strokeWidth="2.7" android:pathData="M76,86L81,92L86,86M81,92V101M76,93H86M76,97H86"/>
+    <!-- 玻璃高光、瓶口及反射 -->
+    <path android:strokeColor="#F3F5F7" android:strokeWidth="3" android:pathData="M52,49L52,56C51,63 33,62 33,79L33,105Q33,121 50,121H89Q106,121 106,105V79C106,63 88,63 88,56L88,49"/>
+    <path android:fillColor="#49FDFEFF" android:pathData="M36,80L50,66L72,66L37,103Z M50,117L100,68L104,77L66,118Z"/>
+    <path android:strokeColor="#FDFEFF" android:strokeWidth="3.2" android:strokeLineCap="round" android:pathData="M48,68Q40,72 40,80V89M40,95V98M99,100V106"/>
+    <path android:fillColor="#D4D6DA" android:strokeColor="#FBFDFF" android:strokeWidth="2.3" android:pathData="M49,43H91a5,5 0,0 1,0 10H49a5,5 0,0 1,0 -10"/>
+    <path android:strokeColor="#FEFEFF" android:strokeWidth="2.6" android:strokeLineCap="round" android:pathData="M51,47H65M70,47H72"/>
+    <path android:strokeColor="#7E8185" android:strokeWidth="2" android:strokeLineCap="round" android:pathData="M82,48H89"/>
+    <!-- 一枚正要投入的金币 -->
+    <group android:pivotX="68" android:pivotY="22" android:rotation="-18">
+        <path android:fillColor="#B6BBC3" android:pathData="M53,24a16,16 0,1 0,32 0a16,16 0,1 0,-32 0"/>
+        <path android:fillColor="#F2F7FF" android:strokeColor="#F8FBFF" android:strokeWidth="1.6" android:pathData="M51,21a16,16 0,1 0,32 0a16,16 0,1 0,-32 0"/>
+        <path android:strokeColor="#D5DCE6" android:strokeWidth="1.6" android:pathData="M55,21a12,12 0,1 0,24 0a12,12 0,1 0,-24 0"/>
+        <path android:strokeColor="#8B9097" android:strokeLineCap="round" android:strokeWidth="2.4" android:pathData="M62,15L67,21L72,15M67,21V28M62,21H72M62,25H72"/>
+    </group>
+    <path android:fillColor="#F4F8FF" android:pathData="M23,40Q24,51 33,52Q24,53 23,64Q22,53 13,52Q22,51 23,40M112,67Q113,74 119,75Q113,76 112,83Q111,76 105,75Q111,74 112,67"/>
+    <path android:fillColor="#FBFDFF" android:pathData="M108,16Q109,26 118,27Q109,28 108,38Q107,28 98,27Q107,26 108,16M35,25a2.3,2.3 0,1 0,4.6 0a2.3,2.3 0,1 0,-4.6 0M20,82a2,2 0,1 0,4 0a2,2 0,1 0,-4 0"/>
+</vector>

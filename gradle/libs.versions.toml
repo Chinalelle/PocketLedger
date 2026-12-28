@@ -1,0 +1,31 @@
+[versions]
+# 与 KechTable / NotePlus 一致的已验证组合：AGP 9.3.3 + Gradle 9.5.0
+# AGP 9.0+ 内置 Kotlin 支持，不再单独应用 kotlin-android 插件
+agp = "9.3.3"
+kotlin = "2.2.10"
+
+compileSdk = "37"
+targetSdk = "37"
+minSdk = "29"
+
+coreKtx = "1.19.1"
+activityCompose = "1.13.0"
+lifecycle = "2.11.0"
+composeBom = "2026.09.00"
+
+[libraries]
+junit = { module = "junit:junit", version = "4.13.2" }
+json = { module = "org.json:json", version = "20180813" }
+compose-bom = { group = "androidx.compose", name = "compose-bom", version.ref = "composeBom" }
+compose-ui = { group = "androidx.compose.ui", name = "ui" }
+compose-ui-graphics = { group = "androidx.compose.ui", name = "ui-graphics" }
+compose-ui-tooling-preview = { group = "androidx.compose.ui", name = "ui-tooling-preview" }
+compose-material3 = { group = "androidx.compose.material3", name = "material3" }
+compose-material-icons-core = { group = "androidx.compose.material", name = "material-icons-core" }
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "activityCompose" }
+androidx-lifecycle-viewmodel-compose = { group = "androidx.lifecycle", name = "lifecycle-viewmodel-compose", version.ref = "lifecycle" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
